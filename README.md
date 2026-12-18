@@ -82,6 +82,20 @@ BankSystem/
 └── README.md
 ```
 
+## 📸 Screenshots
+
+### Dashboard
+![BankFlow Dashboard](screenshots/dashboard.webp)
+
+### My Accounts
+![My Accounts](screenshots/my-accounts.webp)
+
+### Money Transfer
+![Money Transfer](screenshots/transfer.webp)
+
+### Transaction History
+![Transactions](screenshots/transactions.webp)
+
 
 ## ⚙️ Getting Started
 
