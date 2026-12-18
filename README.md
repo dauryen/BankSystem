@@ -183,7 +183,7 @@ This project was developed as a practical portfolio project to improve my skills
 
 ## 👨‍💻 Author
 
-**Daurenai Ulipkan**
+**Ulypkhan Dauryenai**
 
 Computer Engineering and Software
 
